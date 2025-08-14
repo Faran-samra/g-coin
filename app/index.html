@@ -1,0 +1,934 @@
+<!--#set var="title" value="Turn Your G Coin into x900 | Homepage" -->
+<!--#include virtual="/parts/header.html" -->
+
+<style>
+  .token-bar-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #111;
+    z-index: 1000;
+    padding: 10px 0;
+  }
+
+  .token-bar-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .token-bar-inner .label {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-right: 5px;
+  }
+
+  .token-bar-inner .value {
+    font-weight: bold;
+    color: #fff;
+  }
+
+  .buy-btn {
+    background: #ffcc00;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: background 0.3s ease;
+    white-space: nowrap;
+  }
+
+  .buy-btn:hover {
+    background: #e6b800;
+  }
+
+  .container-lg {
+    max-width: 100% !important;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  body {
+    padding-top: 10px;
+  }
+
+  /* Mobile responsiveness */
+  @media (max-width: 576px) {
+    .token-bar-wrapper {
+      padding: 10px 0;
+    }
+
+    .token-bar-inner {
+      flex-direction: row;
+      flex-wrap: nowrap; /* Prevent wrapping */
+      gap: 12px;
+      overflow-x: auto; /* Scroll if needed */
+      -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+    }
+    
+    .buy-btn {
+      
+      padding: 4px 16px;
+    }
+  }
+</style>
+
+<div class="token-bar-wrapper">
+  <div class="container-lg">
+    <div class="row justify-content-center">
+      <div
+        class="col-12 d-flex justify-content-center px-0 px-md-3"
+      >
+        <div class="token-bar-inner">
+          <div>
+            <span class="label">Holders</span>
+            <span class="stat-holders value">—</span>
+          </div>
+          <div>
+            <span class="label">Growth</span>
+            <span class="stat-growth value">—</span>
+          </div>
+          <div>
+            <span class="label">Sold</span>
+            <span class="stat-sold value">—</span>
+          </div>
+          <div>
+            <span class="label">MCap</span>
+            <span class="stat-mcap value">—</span>
+          </div>
+          <a
+            href="https://sharker.com/gcoin?sap=SA*YlAcOvjkaPFFoFHM"
+            class="buy-btn"
+            >BUY</a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="main">
+  <div class="glide">
+    <section class="intro">
+      <div class="glide__track" data-glide-el="track">
+        <div class="glide__slides">
+          <article class="glide__slide slide-1">
+            <div class="container-lg">
+              <div class="row justify-content-center">
+                <div class="col-12 col-lg-11">
+                  <div
+                    class="row justify-content-center justify-content-xxl-start mb-4"
+                  >
+                    <div class="col-12 col-lg-8 col-xxl-7">
+                      <h1
+                        class="title text-uppercase mb-1 text-center text-xxl-start"
+                      >
+                        Turn Your <br class="d-none d-lg-block" /><span
+                          class="g-coin fw-bold"
+                          >Coin</span
+                        >
+                        into
+                        <span class="text-gradient">x900</span>
+                      </h1>
+                    </div>
+                    <div class="col-12">
+                      <div
+                        class="row justify-content-center justify-content-xxl-start mb-4"
+                      >
+                        <div class="col-auto col-xxl-5">
+                          <div
+                            class="row align-items-center title-trigger gx-4"
+                          >
+                            <div class="col-auto">
+                              <span class="text-uppercase">
+                                Before It <br />
+                                Drops to
+                              </span>
+                            </div>
+                            <div class="col-auto">
+                              <span class="title-trigger-achievement fw-bold">
+                                x820
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="col-12 col-xxl-7 mt-3 mt-lg-5 mt-xxl-0 d-flex justify-content-center justify-content-xxl-end"
+                        >
+                          <span class="timer"></span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="text-center text-lg-start d-none d-lg-block">
+                    <p class="mb-0">
+                      The earlier you join, the greater your edge.
+                    </p>
+                    <p class="mb-0">
+                      Right now, we’re in
+                      <span class="fw-bold">Stage [X] out of 157</span> of the G
+                      Coin pre-launch.
+                    </p>
+                    <p class="mb-0">
+                      At each stage, the price of G Coin
+                      <span class="fw-bold">increases</span> — giving early
+                      buyers a
+                      <span class="fw-bold">massive multiplier</span> on their
+                      holdings.
+                    </p>
+                    <p>
+                      <span class="fw-bold"
+                        >Soon, the multiplier will drop from x900 to x820</span
+                      >
+                      — don’t miss this opportunity.
+                    </p>
+                  </div>
+                  <div class="partners-list">
+                    <div
+                      class="row justify-content-center justify-content-lg-start"
+                    >
+                      <div class="col-4 col-sm-auto">
+                        <a href="https://www.playnance.com" target="_blank">
+                          <img
+                            src="images/dist/partners/playnance.png"
+                            alt="Playnance"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                      <div class="col-4 col-sm-auto">
+                        <a href="https://explorer.playblock.io" target="_blank">
+                          <img
+                            src="images/dist/partners/playblock.png"
+                            alt="Playblock"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                      <div class="col-4 col-sm-auto">
+                        <a
+                          href="https://skynet.certik.com/projects/Playnance"
+                          target="_blank"
+                        >
+                          <img
+                            src="images/dist/partners/certik.png"
+                            alt="Certik"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="glide__slide slide-2">
+            <div class="container-lg">
+              <div class="row justify-content-center">
+                <div class="col-12 col-lg-11">
+                  <div class="row mb-4">
+                    <div class="col-12 col-xxl-10 text-center text-lg-start">
+                      <h1 class="title text-uppercase mb-1">last chance</h1>
+                      <h2>to buy in this price</h2>
+                    </div>
+                  </div>
+                  <div
+                    class="row my-lg-5 mb-auto justify-content-center justify-content-lg-start"
+                  >
+                    <div class="col-auto">
+                      <span class="timer"></span>
+                    </div>
+                  </div>
+                  <div class="partners-list">
+                    <div
+                      class="row justify-content-center justify-content-lg-start"
+                    >
+                      <div class="col-4 col-sm-auto">
+                        <a href="https://www.playnance.com" target="_blank">
+                          <img
+                            src="images/dist/partners/playnance.png"
+                            alt="Playnance"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                      <div class="col-4 col-sm-auto">
+                        <a href="https://explorer.playblock.io" target="_blank">
+                          <img
+                            src="images/dist/partners/playblock.png"
+                            alt="Playblock"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                      <div class="col-4 col-sm-auto">
+                        <a
+                          href="https://skynet.certik.com/projects/Playnance"
+                          target="_blank"
+                        >
+                          <img
+                            src="images/dist/partners/certik.png"
+                            alt="Certik"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="text-center text-lg-start d-none d-lg-block">
+                    <p class="mb-0">
+                      The earlier you join, the greater your edge.
+                    </p>
+                    <p class="mb-0">
+                      Right now, we’re in
+                      <span class="fw-bold">Stage [X] out of 157</span> of the G
+                      Coin pre-launch.
+                    </p>
+                    <p class="mb-0">
+                      At each stage, the price of G Coin
+                      <span class="fw-bold">increases</span> — giving early
+                      buyers a
+                      <span class="fw-bold">massive multiplier</span> on their
+                      holdings.
+                    </p>
+                    <p>
+                      <span class="fw-bold"
+                        >Soon, the multiplier will drop from x900 to x820</span
+                      >
+                      — don’t miss this opportunity.
+                    </p>
+                  </div> -->
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="glide__slide slide-3">
+            <div class="container-lg">
+              <div class="row justify-content-center">
+                <div class="col-12 col-lg-11">
+                  <div class="row mb-4">
+                    <div
+                      class="col-12 col-lg-10 col-xxl-8 text-center text-lg-start"
+                    >
+                      <h1 class="title text-uppercase mb-1">
+                        <small>Secured by</small>
+                      </h1>
+                      <div class="title-trigger">
+                        <h2 class="title-trigger-achievement">Certik</h2>
+                      </div>
+                      <h2>The largest auditor in the crypto market</h2>
+                    </div>
+                  </div>
+                  <div
+                    class="row mb-auto my-md-5 justify-content-center justify-content-lg-start"
+                  >
+                    <div class="col-auto">
+                      <span class="timer"></span>
+                    </div>
+                  </div>
+
+                  <div class="partners-list">
+                    <div
+                      class="row justify-content-center justify-content-lg-start"
+                    >
+                      <div class="col-4 col-sm-auto">
+                        <a href="https://www.playnance.com" target="_blank">
+                          <img
+                            src="images/dist/partners/playnance.png"
+                            alt="Playnance"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                      <div class="col-4 col-sm-auto">
+                        <a href="https://explorer.playblock.io" target="_blank">
+                          <img
+                            src="images/dist/partners/playblock.png"
+                            alt="Playblock"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                      <div class="col-4 col-sm-auto">
+                        <a
+                          href="https://skynet.certik.com/projects/Playnance"
+                          target="_blank"
+                        >
+                          <img
+                            src="images/dist/partners/certik.png"
+                            alt="Certik"
+                            class="img-fluid"
+                          />
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- <div class="text-center text-lg-start d-none d-lg-block">
+                    <p class="mb-0">
+                      The earlier you join, the greater your edge.
+                    </p>
+                    <p class="mb-0">
+                      Right now, we’re in
+                      <span class="fw-bold">Stage [X] out of 157</span> of the G
+                      Coin pre-launch.
+                    </p>
+                    <p class="mb-0">
+                      At each stage, the price of G Coin
+                      <span class="fw-bold">increases</span> — giving early
+                      buyers a
+                      <span class="fw-bold">massive multiplier</span> on their
+                      holdings.
+                    </p>
+                    <p>
+                      <span class="fw-bold"
+                        >Soon, the multiplier will drop from x900 to x820</span
+                      >
+                      — don’t miss this opportunity.
+                    </p>
+                  </div> -->
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <article class="payment-methods">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-11">
+            <div
+              class="row align-items-center justify-content-center justify-content-xxl-between gy-4 gy-xxl-0 g-3"
+            >
+              <div
+                class="col-12 col-lg d-flex gap-3 align-items-center justify-content-between"
+              >
+                <span class="d-block col-auto d-sm-none">
+                  Presale is Live
+                </span>
+                <a
+                  href="https://sharker.com/gcoin?sap=SA*YlAcOvjkaPFFoFHM"
+                  target="_blank"
+                  class="btn btn-default"
+                >
+                  <span class="d-sm-none"> Buy Now </span>
+
+                  <span class="d-none d-sm-block">
+                    Buy G Coin Now
+                    <small>Before the Next Stage Hits</small>
+                  </span>
+                </a>
+              </div>
+              <div class="col-12 col-lg-auto text-center text-xxl-end">
+                <img
+                  src="images/dist/payment-methods.png"
+                  alt="Payment Methods"
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <div class="row">
+            <div class="col-12 col-lg-11">
+              <!-- Dots Navigation -->
+              <div class="glide__bullets" data-glide-el="controls[nav]">
+                <button class="glide__bullet" data-glide-dir="=0"></button>
+                <button class="glide__bullet" data-glide-dir="=1"></button>
+                <button class="glide__bullet" data-glide-dir="=2"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section class="buy-g-coin">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <div class="ratio ratio-16x9 mb-5">
+ <iframe 
+  src="https://player.vimeo.com/video/1108878466?autoplay=1&muted=1&quality=1080p" 
+  width="100%" 
+  height="500" 
+  frameborder="0" 
+  allow="autoplay; fullscreen; picture-in-picture" 
+  allowfullscreen>
+</iframe>
+
+
+            <!-- <iframe
+              src="https://www.youtube.com/embed/75Q0zB-2W28?si=RZ3z-2GRKuEHIZdU"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe> -->
+          </div>
+          <p class="paragraph">
+            Ground-Breaking Crypto Presale 2025 Join the G Coin crypto presale
+            2025, engage with the project, <br class="d-none d-lg-block" />
+            and see your contribution grow to new heights.
+          </p>
+          <div class="row justify-content-center mt-5 g-3 g-lg-5">
+            <div class="col-12 col-lg-6">
+              <a
+                href="https://vimeo.com/1109625772?share=copy&autoplay=1"
+                target="_blank"
+                class="btn btn-gradient-outline w-100 glightbox"
+              >
+                <span class="btn-wrapper">
+                  <small>how to</small>
+                  buy with crypto
+                </span>
+              </a>
+            </div>
+            <div class="col-12 col-lg-6">
+              <a
+                href="https://player.vimeo.com/video/1109625772?autoplay=1&quality=1080p"
+                target="_blank"
+                class="btn btn-gradient-outline w-100 glightbox"
+              >
+                <span class="btn-wrapper">
+                  <small>how to</small>
+                  buy with credit card
+                </span>
+              </a>
+            </div>
+            <div class="col-12 col-lg-6 text-center">
+              <a
+                href="https://sharker.com/gcoin?sap=SA*YlAcOvjkaPFFoFHM"
+                target="_blank"
+                class="btn btn-default w-100"
+              >
+                Buy G Coin Now
+                <small>Before the Next Stage Hits</small>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="ai-gaming-coin">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <h2 class="title-section text-uppercase mb-5">
+            <small>The First</small> Ai Gaming Coin
+          </h2>
+          <p class="paragraph text-center text-lg-start">
+            Powered by <span class="fw-bold">Playnance</span> and built on its
+            own ultra-fast, gas-free <br class="d-none d-lg-block" />
+            blockchain -
+            <span class="fw-bold">PlayBlock</span> and secured by
+            <span class="fw-bold">Certik</span>.
+          </p>
+          <div class="partners-list">
+            <div
+              class="row g-3 justify-content-center justify-content-xxl-between align-items-stretch"
+            >
+              <div class="col-auto">
+                <a
+                  href="https://www.playnance.com"
+                  target="_blank"
+                  class="partners-list-item"
+                >
+                  <img
+                    src="images/dist/partners/playnance.png"
+                    alt="Playnance"
+                    class="img-fluid"
+                  />
+                  <p>
+                    Playnance switches traditional iGaming with the clear,
+                    trustless world of GameFi.
+                  </p>
+                  <p>
+                    ecosystem prioritizes players, providing a seamless
+                    transition to the future of online gaming and trading.
+                  </p>
+                </a>
+              </div>
+              <div class="col-auto">
+                <a
+                  href="https://explorer.playblock.io"
+                  target="_blank"
+                  class="partners-list-item"
+                >
+                  <img
+                    src="images/dist/partners/playblock.png"
+                    alt="Playblock"
+                    class="img-fluid"
+                  />
+                  <p>
+                    Playblock is the first zero-gas Layer-3 gaming chain powered
+                    by Arbitrum Orbit on Gelato RaaS.
+                  </p>
+                </a>
+              </div>
+              <div class="col-auto">
+                <a
+                  href="https://skynet.certik.com/projects/Playnance"
+                  target="_blank"
+                  class="partners-list-item"
+                >
+                  <img
+                    src="images/dist/partners/certik.png"
+                    alt="Certik"
+                    class="img-fluid"
+                  />
+                  <p>
+                    CertiK is a leading blockchain security firm that audits
+                    smart contracts to ensure safety and transparency in
+                    decentralized platforms.
+                  </p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="about">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <h2 class="title-section text-uppercase mb-5">
+            <small>What Is</small> the G Coin?
+          </h2>
+          <p class="paragraph text-center text-lg-start">
+            <span class="fw-bold">G Coin</span> is the core utility token
+            powering a new wave of
+            <span class="fw-bold"
+              >Web3 gaming, prediction, <br class="d-none d-lg-block" />
+              and social entertainment platforms.</span
+            >
+          </p>
+          <h3>It’s designed to:</h3>
+          <ul class="g-list">
+            <li>
+              <span class="fw-bold">Drive real user engagement</span> in
+              prediction markets, casino games, and gamified challenges
+            </li>
+            <li>
+              <span class="fw-bold">Provide true utility</span> across multiple
+              white-label apps and ecosystems
+            </li>
+            <li>
+              <span class="fw-bold">Appreciate in value</span> through staged
+              liquidity expansion and adoption
+            </li>
+            <li>
+              <span class="fw-bold">Support global adoption</span> with fiat +
+              crypto payment integrations
+            </li>
+          </ul>
+          <p class="paragraph">
+            Whether you’re a player, a believer in early-stage crypto, or just
+            here for <br class="d-none d-lg-block" />
+            the gains — G Coin is built to reward you.
+          </p>
+          <div class="row mt-5">
+            <div class="col-12 col-lg-7">
+              <a
+                href="https://sharker.com/gcoin?sap=SA*YlAcOvjkaPFFoFHM"
+                target="_blank"
+                class="btn btn-default w-100"
+              >
+                Buy G Coin Now
+                <small>Before the Next Stage Hits</small>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="powered-by">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <h3 class="text-center">POWERED BY</h3>
+          <div
+            class="row align-items-center justify-content-center justify-content-xxl-between powered-by-list g-5"
+          >
+            <div class="col-12 col-sm-auto text-center">
+              <a
+                href="https://cointelegraph.com/press-releases/playnance-launches-playw3-a-revolutionary-onchain-web3-social-platform"
+                target="_blank"
+              >
+                <img
+                  src="images/dist/partners/cointelegraph.png"
+                  alt="Cointelegraph"
+                  class="img-fluid"
+                />
+              </a>
+            </div>
+            <div class="col-12 col-sm-auto text-center">
+              <a
+                href="https://m.investing.com/news/cryptocurrency-news/playnance-launches-g-coin--a-nextgen-crypto-asset-with-real-daily-utility-and-onchain-scarcity-4137154?ampMode=1"
+                target="_blank"
+              >
+                <img
+                  src="images/dist/partners/investing.png"
+                  alt="Investing"
+                  class="img-fluid"
+                />
+              </a>
+            </div>
+            <div class="col-12 col-sm-auto text-center">
+              <a
+                href="https://www.theblock.co/press-releases/363857/playw3-launches-250m-on-chain-partner-fund-to-support-global-web3-gaming-ecosystem
+                "
+                target="_blank"
+              >
+                <img
+                  src="images/dist/partners/block.png"
+                  alt="The Block"
+                  class="img-fluid"
+                />
+              </a>
+            </div>
+            <div class="col-12 col-sm-auto text-center">
+              <a
+                href="https://news.bitcoin.com/he/playnance-mashika-et-playw3-platformat-misakim-khevratiyim-web3-mleah-bsharshet-habnuya-al-playblock"
+                target="_blank"
+              >
+                <img
+                  src="images/dist/partners/bitcoin.png"
+                  alt="Bitcoin"
+                  class="img-fluid"
+                />
+              </a>
+            </div>
+            <div class="col-12 col-sm-auto text-center">
+              <a
+                href="https://www.benzinga.com/pressreleases/25/08/46858257/g-coin-is-taking-over-the-gaming-world-powering-the-shift-from-web2-to-web3-with-growing-daily-util"
+                target="_blank"
+              >
+                <img
+                  src="images/dist/partners/benziga.png"
+                  alt="Benziga"
+                  class="img-fluid"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="eco-system">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <div class="row justify-content-between">
+            <div class="col-12 col-lg-6">
+              <h2 class="title-section text-uppercase mb-5">
+                <small>The <span class="fw-bold">G Coin</span></small>
+                <span class="fw-normal">Ecosystem</span>
+              </h2>
+              <p class="paragraph text-center text-lg-start">
+                The G Coin ecosystem includes multiple white-label platforms
+                that deliver games, prediction markets, and interactive social
+                challenges.
+              </p>
+              <p class="paragraph text-center text-lg-start">
+                These platforms operate independently — but are all powered by a
+                single shared token.
+              </p>
+              <h4 class="fw-light fst-italic text-uppercase">
+                As more platforms join the ecosystem, demand for G Coin grows —
+                and so does your potential upside.
+              </h4>
+            </div>
+            <div class="col-12 col-lg-5">
+              <h3 class="text-uppercase">Core Features:</h3>
+              <ul class="core-features-list">
+                <li class="icon-platforms">
+                  <h4>Web3 Prediction Platforms</h4>
+                  powered by social dynamics, data, and
+                  <br class="d-none d-lg-block" />
+                  incentives
+                </li>
+                <li class="icon-casino">
+                  <h4>Casino & Skill-Based Games</h4>
+                  original + licensed titles with tokenized
+                  <br class="d-none d-lg-block" />
+                  rewards
+                </li>
+                <li class="icon-operation">
+                  <h4>Borderless Operation</h4>
+                  backed by legal opinions and designed to
+                  <br class="d-none d-lg-block" />
+                  avoid common regulatory traps
+                </li>
+                <li class="icon-onboarding">
+                  <h4>Mainstream Onboarding</h4>
+                  with support for PayPal, Stripe, and crypto
+                </li>
+                <li class="icon-referral">
+                  <h4>Referral & Viral Loops</h4>
+                  reward users for spreading the word and
+                  <br class="d-none d-lg-block" />
+                  growing adoption
+                </li>
+              </ul>
+            </div>
+            <div class="col-12 col-lg-6">
+              <div class="img-ecosystem">
+                <img
+                  src="images/dist/img-ecosystem.png"
+                  alt="Ecosystem"
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="prelaunch">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <h2 class="title-section">
+            Why <span class="fw-bold">157 Pre-Launch</span> Stages?
+          </h2>
+          <h4 class="text-uppercase text-center text-lg-start">
+            This isn’t a pump-and-dump. It’s a structured launch to:
+          </h4>
+          <ul class="g-list text-uppercase">
+            <li>Build real liquidity</li>
+            <li>Strengthen tokenomics</li>
+            <li>Prepare each layer of the ecosystem</li>
+            <li>Reward early adopters with better pricing</li>
+          </ul>
+          <p class="paragraph text-center text-lg-start">
+            Each stage brings us closer to global adoption — and brings you
+            closer to real returns.
+          </p>
+          <div class="row mt-5">
+            <div class="col-12 col-lg-5">
+              <a
+                href="https://sharker.com/gcoin?sap=SA*YlAcOvjkaPFFoFHM"
+                target="_blank"
+                class="btn btn-default w-100"
+              >
+                Buy G Coin Now
+                <small>Before the Next Stage Hits</small>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="how-to-profit">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <h2 class="title-section text-uppercase">
+            <small>How to Profit</small> from G Coin?
+          </h2>
+          <div class="g-coin-list">
+            <div class="row g-4 align-items-stretch">
+              <div class="col-12 col-lg-6">
+                <div class="g-coin-list-item">
+                  <div class="g-coin-list-item-wrapper">
+                    <h3>Buy G Coin early</h3>
+                    <p>each stage increases the price</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6">
+                <div class="g-coin-list-item">
+                  <div class="g-coin-list-item-wrapper">
+                    <h3>Use your G Coins</h3>
+                    <p>in ecosystem platforms to multiply and earn</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6">
+                <div class="g-coin-list-item">
+                  <div class="g-coin-list-item-wrapper">
+                    <h3>Refer others</h3>
+                    <p>and grow your network (and your holdings)</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6">
+                <div class="g-coin-list-item">
+                  <div class="g-coin-list-item-wrapper">
+                    <h3>Celebrate with us</h3>
+                    <p>as we approach the final stages</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="platform-engine">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11">
+          <h2 class="title-section text-uppercase">
+            <small>G Coin Is Not Just a Token</small>
+            It's a Multi-Platform Engine
+          </h2>
+          <p class="paragraph text-center text-lg-start">
+            <span class="fw-bold">G Coin</span> isn’t tied to a single site or
+            brand. <br class="d-none d-lg-block" />
+            It’s a decentralized engine powering an entire universe of games,
+            predictions, <br class="d-none d-lg-block" />
+            and tokenized entertainment — with more partners joining every
+            month.
+          </p>
+          <ul class="g-list text-uppercase">
+            <li>
+              <span class="fw-bold">Think early crypto</span> meets viral social
+              gaming.
+            </li>
+            <li>
+              <span class="fw-bold">Think smart tokenomics</span> meets
+              real-world payments.
+            </li>
+            <li><span class="fw-bold">Think G Coin</span> — today.</li>
+          </ul>
+          <div class="row mt-5">
+            <div class="col-12 col-lg-5">
+              <a
+                href="https://sharker.com/gcoin?sap=SA*YlAcOvjkaPFFoFHM"
+                target="_blank"
+                class="btn btn-default w-100"
+              >
+                Buy G Coin Now
+                <small>Before the Next Stage Hits</small>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+
+<!--#include virtual="/parts/footer.html" -->
