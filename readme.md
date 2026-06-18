@@ -1,150 +1,231 @@
-<h1>OptimizedHTML 5</h1>
-<p>Lightweight production-ready Gulp starter.</p>
+# G Coin — Presale Landing Page
 
-<p>
-  <img src="https://raw.githubusercontent.com/agragregra/OptimizedHTML-5/master/app/images/src/preview.jpg" alt="Start HTML Template">
-</p>
+G Coin is a cryptocurrency presale website for the **G Coin** token — the first AI gaming coin built on the PlayBlock blockchain, powered by Playnance and audited by CertiK. This repository contains the complete static landing page used to promote and drive purchases during the 157-stage pre-launch campaign.
 
-<p><strong>OptimizedHTML 5</strong> - lightweight startup environment with <strong>Gulp</strong>, <strong>Preprocessors (Sass, Scss, Less, Stylus)</strong>, <strong>cssnano</strong>, <strong>Browsersync</strong>, <strong>PostCSS</strong>, <strong>Autoprefixer</strong>, <strong>webpack-stream</strong>, <strong>Babel</strong>, <strong>Rsync</strong>, <strong>CSS Reboot</strong> (Bootstrap reboot), Server-side <strong>HTML imports</strong> (SSI), <strong>build</strong>, <strong>gulp-imagemin</strong>. It uses best practices of images compression, JavaScript, CSS optimizing and contains a <strong>.htaccess</strong> code for resources caching (images, fonts, HTML, CSS, JS and other content types).</p>
+---
 
-<h2>How to use OptimizedHTML 5</h2>
+## About G Coin
 
-<p>Clone into the current folder with remove all unnecessary (one command):</p>
+**G Coin** is the core utility token powering a new wave of Web3 gaming, prediction markets, and social entertainment platforms. It is:
 
-<pre>git clone https://github.com/agragregra/OptimizedHTML-5 .; rm -rf trunk .gitignore readme.md .git .editorconfig</pre>
+- Built on **PlayBlock** — the first zero-gas Layer-3 gaming chain, powered by Arbitrum Orbit on Gelato RaaS
+- Backed by **Playnance** — a GameFi ecosystem that transitions traditional iGaming into trustless Web3
+- Audited by **CertiK** — the largest smart contract auditor in the crypto market
 
-<ol>
-  <li>Clone or <a href="https://github.com/agragregra/OptimizedHTML-5/archive/master.zip">Download</a> <strong>OptimizedHTML 5</strong> from GitHub</li>
-  <li>Install Node Modules: <strong>npm i</strong></li>
-  <li>Run: <strong>npm run dev</strong></li>
-  <li>Build: <strong>npm run build</strong></li>
-</ol>
+**Contract Address:** `0xC3B539972C522d883aaA904aAAdcfE69A2d9F26B` (PlayBlock network)
 
-<h2>Main Gulpfile.js options:</h2>
+### Token Utility
 
-<ul>
-  <li><strong>preprocessor</strong>: Optional preprocessor (sass, less, styl). 'sass' also work with the Scss syntax in "styles/sass/blocks/" import folder</li>
-  <li><strong>fileswatch</strong>: List of files extensions for watching & hard reload</li>
-</ul>
+- Drive user engagement in prediction markets, casino games, and gamified challenges
+- Provide utility across multiple white-label apps and ecosystems
+- Appreciate in value through 157 staged liquidity expansion
+- Support global adoption with fiat + crypto payment integrations (PayPal, Stripe, crypto)
 
-<h2>Main Gulp tasks:</h2>
+### 157-Stage Pre-Launch
 
-<ul>
-  <li><strong>gulp</strong>: run default gulp task (scripts, images, styles, browsersync, startwatch)</li>
-  <li><strong>scripts, styles, images, assets</strong>: build assets (css, js, images or all)</li>
-  <li><strong>deploy</strong>: project deployment via <strong>Rsync</strong></li>
-  <li><strong>build</strong>: project build</li>
-</ul>
+The presale runs across **157 stages**, with the token price increasing at each stage. Early buyers receive a much higher multiplier (up to **x900**) compared to later stages. This structured approach builds real liquidity, strengthens tokenomics, and prepares each layer of the ecosystem before the full public launch.
 
-<h2>Basic rules</h2>
+---
 
-<h4>src's & dist's:</h4>
+## Ecosystem
 
-<ol>
-  <li>All <strong>src | dist scripts</strong> located in <strong>app/js/app.js | app.min.js</strong></li>
-  <li><strong>Main Sass|Less|Styl</strong> src files located in <strong>app/styles/{preprocessor}/main.*</strong></li>
-  <li>All <strong>compressed styles</strong> located in <strong>app/css/main.min.css</strong></li>
-  <li>Project <strong>styles config</strong> placed in <strong>app/styles/{preprocessor}/_config.*</strong></li>
-  <li>All <strong>src images</strong> placed in <strong>app/images/src/</strong> folder</li>
-  <li>All <strong>compressed images</strong> placed in <strong>app/images/dist/</strong> folder</li>
-</ol>
+The G Coin ecosystem spans multiple white-label platforms, all sharing a single token:
 
-<h4>Include parts of HTML code:</h4>
+| Feature | Description |
+|---|---|
+| Web3 Prediction Platforms | Powered by social dynamics, data, and incentives |
+| Casino & Skill-Based Games | Original + licensed titles with tokenized rewards |
+| Borderless Operation | Backed by legal opinions, designed to avoid regulatory traps |
+| Mainstream Onboarding | PayPal, Stripe, and crypto support |
+| Referral & Viral Loops | Users rewarded for spreading adoption |
 
-<p>Include parts of html code is implemented using SSI Browsersync server side. You can import any part of the code using construction in any of html files:</p>
+---
 
-<pre>&lt;!--#include virtual="/parts/header.html" --&gt;</pre>
+## Pages
 
-<p>Variables? No problem:</p>
+| File | Title | Purpose |
+|---|---|---|
+| [app/index.html](app/index.html) | Turn Your G Coin into x900 | Main presale landing page |
+| [app/privacy.html](app/privacy.html) | Privacy Policy | Data collection and usage disclosures |
+| [app/terms.html](app/terms.html) | Terms and Conditions | Usage license, disclaimers, investment risk |
 
-<pre>
-&lt;!--#set var="title" value="OptimizedHTML 5" --&gt;
-&lt;!--#include virtual="/parts/header.html" --&gt;
-</pre>
+---
 
-<p>In "/parts/header.html":</p>
+## Tech Stack
 
-<pre>
-&lt;title&gt;&lt;!--#echo var="title" --&gt;&lt;/title&gt;
-</pre>
+| Category | Technology |
+|---|---|
+| Build tool | Gulp 5 |
+| CSS preprocessor | SASS / SCSS |
+| CSS framework | Bootstrap 5 (grid + reboot) |
+| CSS processing | PostCSS, Autoprefixer, cssnano |
+| JavaScript bundler | Webpack 5 + Babel |
+| Dev server | BrowserSync with SSI (Server-Side Includes) |
+| Image optimization | imagemin (mozjpeg, pngquant, svgo) |
+| Deployment | Rsync via gulp-rsync |
 
-<h4>Include parts of Preprocessor code:</h4>
+### Frontend Libraries
 
-<p>All included parts of preprocessor files placed in the folder "styles/{preprocessor}/blocks/". Any number of preprocessor files can be placed here and in any order. They will be automatically included in the "styles/{preprocessor}/main.*" file and processed by the selected preprocessor.</p>
+| Library | Version | Purpose |
+|---|---|---|
+| [@glidejs/glide](https://glidejs.com/) | ^3.7.1 | Hero section carousel / slider |
+| [glightbox](https://biati-digital.github.io/glightbox/) | ^3.3.1 | Lightbox for video tutorials |
+| [simplycountdown.js](https://vinceumo.github.io/simplyCountdown.js/) | ^3.0.1 | Countdown timer to next stage |
+| [ethers.js](https://docs.ethers.org/) | 5.7.2 (CDN) | Live on-chain stats via PlayBlock RPC |
 
-<h2>Included features</h2>
+---
 
-<ol>
-  <li><a href="https://getbootstrap.com/docs/5.3/content/reboot/">bootstrap-reboot</a> - Bootstrap Reboot CSS collection</li>
-   <li><a href="https://getbootstrap.com/docs/5.3/layout/grid/">bootstrap-grid</a> (optional) - Bootstrap Grid collection</li>
-</ol>
+## Live Token Stats Bar
 
-<h2>Helpers</h2>
+The fixed top bar on the homepage fetches and displays live data every **30 seconds** from two sources in parallel:
 
-<h3>Fonts</h3>
+- **PlayBlock Block Explorer API** — token holder count
+  - Endpoint: `https://explorer.playblock.io/api/v2/tokens/0xC3B539972C522d883aaA904aAAdcfE69A2d9F26B`
+- **PlayBlock RPC (ethers.js)** — sold tokens, market cap, price growth
+  - RPC: `https://rpc.playblock.io`
+  - Contract methods: `totalSold()`, `totalSupply()`, `currentPrice()`, `PRICE_SCALE()`, `decimals()`
 
-<p>The woff2 fonts are currently recommended.</p>
+Stats displayed:
 
-<p>Converter recommended: <a href="https://www.fontsquirrel.com/tools/webfont-generator">https://www.fontsquirrel.com/tools/webfont-generator</a><br>
+| Stat | Source |
+|---|---|
+| Holders | Block Explorer API (`holders_count`) |
+| Growth | Calculated: `((currentPrice - initialPrice) / initialPrice) * 100` |
+| Sold | `totalSold()` from contract, formatted (K/M/B/T) |
+| MCap | `totalSupply() * currentPrice()`, formatted (K/M/B/T) |
 
-<h3>font-weight helper</h3>
+---
 
-<ul>
-  <li><strong>100</strong> - Thin (Hairline)</li>
-  <li><strong>200</strong> - Extra Light (Ultra Light)</li>
-  <li><strong>300</strong> - Light</li>
-  <li><strong>400</strong> - Regular (Normal)</li>
-  <li><strong>500</strong> - Medium</li>
-  <li><strong>600</strong> - Semi Bold (Demi Bold)</li>
-  <li><strong>700</strong> - Bold</li>
-  <li><strong>800</strong> - Extra Bold (Ultra Bold)</li>
-  <li><strong>900</strong> - Black (Heavy)</li>
-</ul>
+## Project Structure
 
-<h2>Caching</h2>
+```
+g-coin/
+├── app/
+│   ├── css/
+│   │   └── app.min.css          # Compiled & minified stylesheet
+│   ├── fonts/
+│   │   └── roboto-*.woff2       # Roboto font variants (regular, bold, italic)
+│   ├── images/
+│   │   ├── src/                 # Source images (pre-optimization)
+│   │   ├── dist/                # Optimized images served in production
+│   │   │   ├── partners/        # Partner logos (Playnance, PlayBlock, CertiK, etc.)
+│   │   │   └── slides/          # Hero slider images
+│   │   └── favicon/             # Favicon set (ico, svg, png, apple-touch)
+│   ├── js/
+│   │   ├── app.js               # Source JavaScript entry point
+│   │   └── app.min.js           # Bundled & minified output
+│   ├── parts/
+│   │   ├── header.html          # Shared HTML header (SSI include)
+│   │   └── footer.html          # Shared HTML footer (SSI include)
+│   ├── index.html               # Main landing page
+│   ├── privacy.html             # Privacy policy page
+│   └── terms.html               # Terms and conditions page
+├── gulpfile.js                  # Gulp task definitions
+├── package.json
+└── readme.md
+```
 
-<p>Create or open <strong>.htaccess</strong> file in root folder of website (Apache). Place this code for resources caching:</p>
+### SSI (Server-Side Includes)
 
-<pre>
-&lt;ifModule mod_expires.c&gt;
+HTML pages use SSI directives for shared partials, processed by `browsersync-ssi` in dev and `ssi` during build:
 
-# Add correct content-type for fonts & SVG
-AddType application/font-woff2 .woff2
-AddType image/svg+xml .svg
+```html
+<!--#set var="title" value="Page Title" -->
+<!--#include virtual="/parts/header.html" -->
+```
 
-ExpiresActive On
-ExpiresDefault "access plus 5 seconds"
+The `<title>` tag in `header.html` reads the `title` variable via `<!--#echo var="title" -->`.
 
-# Cache Images
-ExpiresByType image/x-icon "access plus 2592000 seconds"
-ExpiresByType image/jpeg "access plus 2592000 seconds"
-ExpiresByType image/png "access plus 2592000 seconds"
-ExpiresByType image/gif "access plus 2592000 seconds"
-ExpiresByType image/svg+xml "access plus 2592000 seconds"
+---
 
-# Cache Fonts
-ExpiresByType application/font-woff2 "access plus 2592000 seconds"
-ExpiresByType image/svg+xml "access plus 2592000 seconds"
+## Getting Started
 
-# Cache other content types (CSS, JS, HTML, XML)
-ExpiresByType text/css "access plus 604800 seconds"
-ExpiresByType text/javascript "access plus 2592000 seconds"
-ExpiresByType application/javascript "access plus 2592000 seconds"
-ExpiresByType application/x-javascript "access plus 2592000 seconds"
-ExpiresByType text/html "access plus 600 seconds"
-ExpiresByType application/xhtml+xml "access plus 600 seconds"
+### Prerequisites
 
-&lt;/ifModule&gt;
+- Node.js (LTS recommended)
+- npm
 
-&lt;ifModule mod_deflate.c&gt;
+### Install
 
-AddOutputFilterByType DEFLATE text/html text/plain text/xml application/xml application/xhtml+xml text/css text/javascript application/javascript application/x-javascript application/font-woff2 image/svg+xml
+```bash
+npm install
+```
 
-&lt;/ifModule&gt;
-</pre>
+### Development
 
-<h2>Issues</h2>
+Starts BrowserSync dev server at `localhost:3000` with live reload, SSI support, and file watching:
 
-<ol>
-  <li>Long Preprocessor compile: Disable the "safe write" option in PHPStorm/WebStorm settings.</li>
-</ol>
+```bash
+npm run dev
+```
+
+### Production Build
+
+Cleans `dist/`, optimizes images, bundles JS, compiles CSS, copies assets, and compiles SSI includes into flat HTML:
+
+```bash
+npm run build
+```
+
+Output is placed in the `dist/` folder.
+
+---
+
+## Gulp Tasks
+
+| Task | Description |
+|---|---|
+| `default` | scripts → styles → images → browsersync + startwatch |
+| `scripts` | Bundle `app/js/app.js` via Webpack + Babel → `app/js/app.min.js` |
+| `styles` | Compile SASS → PostCSS (autoprefixer + cssnano) → `app/css/app.min.css` |
+| `images` | Optimize images from `app/images/src/` → `app/images/dist/` |
+| `assets` | Run scripts + styles + images |
+| `build` | Full production build to `dist/` |
+| `deploy` | Deploy `dist/` to remote server via Rsync |
+
+### Configurable Options (`gulpfile.js`)
+
+```js
+let preprocessor = 'sass'   // Options: 'sass', 'less', 'styl'
+let fileswatch   = 'html,htm,txt,json,md,woff2'  // Extensions that trigger hard reload
+```
+
+---
+
+## Media & Partners
+
+### Featured In
+
+- [CoinTelegraph](https://cointelegraph.com/press-releases/playnance-launches-playw3-a-revolutionary-onchain-web3-social-platform)
+- [Investing.com](https://m.investing.com/news/cryptocurrency-news/playnance-launches-g-coin--a-nextgen-crypto-asset-with-real-daily-utility-and-onchain-scarcity-4137154)
+- [The Block](https://www.theblock.co/press-releases/363857/playw3-launches-250m-on-chain-partner-fund-to-support-global-web3-gaming-ecosystem)
+- [Bitcoin.com](https://news.bitcoin.com/he/playnance-mashika-et-playw3-platformat-misakim-khevratiyim-web3-mleah-bsharshet-habnuya-al-playblock)
+- [Benzinga](https://www.benzinga.com/pressreleases/25/08/46858257/g-coin-is-taking-over-the-gaming-world-powering-the-shift-from-web2-to-web3-with-growing-daily-util)
+
+### Partners
+
+| Partner | Role | Link |
+|---|---|---|
+| Playnance | Ecosystem builder & token issuer | [playnance.com](https://www.playnance.com) |
+| PlayBlock | Zero-gas L3 blockchain | [explorer.playblock.io](https://explorer.playblock.io) |
+| CertiK | Smart contract auditor | [skynet.certik.com](https://skynet.certik.com/projects/Playnance) |
+
+---
+
+## Social
+
+- Twitter / X: [@official_gcoin](https://x.com/official_gcoin?s=21)
+- Telegram: [t.me/TheSharker](https://t.me/TheSharker)
+
+---
+
+## Legal
+
+- [Privacy Policy](app/privacy.html) — Last updated August 2025
+- [Terms and Conditions](app/terms.html) — Last updated August 2025
+
+> **Investment Disclaimer:** Cryptocurrency investments carry significant risk and may result in loss of capital. The information on this website is for educational purposes only and should not be considered financial advice. Always conduct your own research before making investment decisions.
+
+---
+
+© 2025 G Coin. All Rights Reserved.
